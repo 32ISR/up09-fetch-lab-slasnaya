@@ -89,3 +89,7 @@ body {
     background: #fee2e2;
     color: #991b1b;
 }
+
+.card__typeBody {
+    font-weight: 700;
+}
